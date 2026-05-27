@@ -1,0 +1,17 @@
+<DOCTYPE html>
+<html>
+<head>
+<html lang="es-ES">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Concierto</title>
+</head>
+<body>
+<! -- esto es un comentario -->
+<p><q> Esto es una citación </q><p>
+<p><blockquote cite="https://www.w3schools.com/html/html_quotation_elements.asp">
+HTML Quotation and Citation Elements</p>
+<p><bdo dir="rtl">This is text is in inverse orden</p>
+<p><address>This text </address>can be<cite> special</cite></p>
+<a href="https://www.w3schools.com/html/html_quotation_elements.asp"><p style="color:#F46666;" amazing <abbr title="Organización mundial de la salud">OMS</abbr>Jiasjias</a>
+</body>
+</html>

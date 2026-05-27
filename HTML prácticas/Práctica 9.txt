@@ -1,0 +1,14 @@
+<DOCTYPE html>
+<html>
+<head>
+<title>Concierto de rock</title>
+<meta charset="UTF-8">
+<html lang="es-ES">
+</head>
+<body>
+<p><b>This a bold text<b><p>
+<p><i>This a italic text<i><p>
+<h1 style="font-size:60px; font-family=	Courier" <strong> this is a h1 with special size and font and important <strong> </h1>
+<h2 style="text-align:Center;" <i>This is a <em> italic </em> text</i></h2>
+<a href="https://www.w3schools.com/html/html_formatting.asp"><p style="color:#FF0000; font-size:120px;" <title style="color:#FFFF00; text-align:Right;" <b>Extra</b> information </title> Link with <del>some<del><marked>style<del>s<del></p></a>
+<img src="Ejemplo.png" alt="keyword" style="font-family:Verdana; font-size:150;" width="100px" height="100px" title="<sup> Extra </sup> Information, other <sub> types of </sub> <ins> let<mark>ters</mark></ins>">

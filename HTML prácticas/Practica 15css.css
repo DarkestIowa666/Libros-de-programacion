@@ -1,0 +1,20 @@
+table, th, td {
+font-family: Arial;
+font-size: 15px;
+margin: 5px;
+border: 8px;
+border-collapse: Collapse;
+font-style: bold;
+}
+table {
+border-spacing: 5px;
+}
+th, td {
+padding: 6px;
+text-align: right;
+}
+
+h1 {
+font-family: verdana;
+font-size: 40px
+}

@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-type" Content="text/html; charset="UTF-8";/>
+<title>Links3</title>
+</head>
+<body>
+<a href="../Scratch/Ejemplo html/Practica 1.html#jump"><p>Enlace que salta que te salta y te resaltó</p></a>
+</body>
+</html>

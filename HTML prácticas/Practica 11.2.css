@@ -1,0 +1,15 @@
+p.clas {
+color:#FF0000;
+font-family:Verdana;
+border: 10px solid powderblue;
+margin: 20px; 
+padding: 40px;
+}
+#id {
+color:#00FFFF;
+font-family:Courier;
+font-size:80px;
+border: 20px inset #F403CC
+margin: 5px;
+padding: 30px;
+}

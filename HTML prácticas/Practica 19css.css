@@ -1,0 +1,40 @@
+*{margin:0; padding:0; box-sizing:border-box;}
+.todo{
+width: 100%;
+border: 1px solid gray;
+}
+header{
+color:#FFAA00;
+text-align:center;
+background-color:#AAFF00; 
+font-size:70px;
+
+}
+nav{
+
+margin: 0;
+float:left;
+max-width: 300px;
+font-size:25px;
+}
+
+article{
+background-color:#000000;
+text-align:center;
+color:#0000FF;
+font-size:25px;
+margin-left:150px;
+border-left: 1px solid gray;
+padding-bottom:2em;
+padding-top:1em;
+}
+footer{
+background-color:#AAAAAA;
+color:#FFFFFF;
+font-size:15px;
+clear:left;
+}
+a{
+	display:block;
+text-decoration:none;
+}

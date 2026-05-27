@@ -1,0 +1,13 @@
+!DOCTYPE<html>
+<html>
+<head>
+<title> GG REPORT </title>
+</head>
+<body>
+<h1> This is a heading h1 </h1>
+<p> This is a paragraph </p>
+<p> This <br /> is <br /> a paragraph with <br /> line breakers <br /> </p>
+<a href="https://twitter.com/?lang=es"> this is a link </a>
+<a href="https://twitter.com/?lang=es"> <img src "NOSECUANTO.JPG" alt="keyword" Width="200" height="200"> </a>
+</body>
+</html>

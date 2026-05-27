@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset="UTF-8";/>
+<title> Links </title>
+<link rel="stylesheet" href="Practica 12.css">
+</head>
+<body>
+<a href="prueba/Practica 1.html"><p>Clic para practica 1</p></a>
+</body>
+</html>

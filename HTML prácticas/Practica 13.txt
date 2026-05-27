@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-type" Content="text/html; charset="UTF-8"/>
+<title>Stylous links</title>
+<link rel="stylesheet" href="Practica 13.css">
+</head>
+<body>
+<p> Hola soy un texto estiloso </p>
+<a id="1" href="https://www.w3schools.com/html/html_links.asp" target="_blank" title="Hoja de estilos">Adornitos C:</a>
+<a id="2" href="https://www.w3schools.com/html/html_links.asp" target="_top" title="Hoja de estilos también"><img id="4" src="tux.jpg"></a>
+<img id="3" src="images.jpg" title="Fotito">
+</body>
+</html>

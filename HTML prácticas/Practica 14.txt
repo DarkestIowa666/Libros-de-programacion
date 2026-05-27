@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- Hacer un mapa de imagen, una imagen flotante, asignar imagen a fondos tanto de parrafo como de todo el html y crear una composición de imágenes según el tamaño del launcher con picture -->
+<meta http-equiv="Content-type" Content="text/html; charset="UTF-8"/>
+<title>Imágenes</title>
+<link rel="stylesheet" href="practica14.css">
+</head>
+<body>
+<p id="1" Texto con imagen flotaaante flota que te flota </p>
+<h1> Texto con imagen de fondo
+<map name="mapimage">
+<area shape="rect" coords="0,0,208,208" alt="Tarjeta" title="Tarjeta" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="0,416,208,208" alt="Caja fuerte" title="Caja fuerte" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="0,832,208,208" alt="Monedero" title="Monedero" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="416,0,208,208" alt="Hucha" title="Hucha" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="416,416,208,208" alt="Despertador" title="Despertador" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="416,832,208,208" alt="Dinero" title="Dinero" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="832,0,208,208" alt="Calculadora" title="Calculadora" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="832,416,208,208" alt="Museo" title="Museo" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<area shape="rect" coords="832,832,208,208" alt="Título" title="Título" href="https://www.w3schools.com/tags/att_img_usemap.asp">
+<img src="elementos.jpg" alt="diferentes elementos" usemap="#mapimage">	
+</body>
+</html>

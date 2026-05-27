@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="content-type" content="html/text"; charset="UTF-8"/>
+<title>DivAndSpam</title>
+<link rel="stylesheet" href="Practica 17css.css">
+</head>
+<body>
+<div>
+<h2>This is an</h2>
+<p>only <span>important</span>block</p>
+<table>
+<tr>
+<th>Hola</th>
+<th>salu<span>dos</span></th>
+</tr>
+<tr>
+<td>jaja</td>
+<td>2</td>
+</tr>
+</table>
+</div>
+
+<div>
+<p> Jaja esto ya es otro bloque equisde <p>
+</div>

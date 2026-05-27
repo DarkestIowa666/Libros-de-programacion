@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<html lang="es-ES">
+<title>Práctica 7</title>
+<meta charset="UTF-8">
+</head>
+<body>
+<h1 style="font-size:60px;">H1 with non standar size</h1>
+<h2 style="font-size:30px;">h2 with non standar size</h2>
+<h3 title='Extra "comillas" information'>h3 with extra information</h3>
+<p> Paragraph <br /> with one line breaker </p>
+<p style="color:#F0A000;"> paragrpah cani C: </p>
+<a href="https://www.w3schools.com/html/html_attributes.asp"><img src="Ejemplo.png" alt="Keyword" widht="50px" height="50px"> </a>
+</body>
+</html>

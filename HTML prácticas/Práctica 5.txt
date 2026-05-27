@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<html lang="es-ES">
+</head>
+<body>
+<h1> This is a heading </h1>
+<h3> this is another smaller heading </h3>
+<p> This is a paragraph </p>
+<p lang="fr"> tête </p>
+<h1 style="color:#FFC400"> This a paragraph cani
+<a lang="fr" title style="color:#0000FF"> Ahora me volví Cani href="https://twitter.com/?lang=es"> Soy alguien decente
+</body>
+</html>

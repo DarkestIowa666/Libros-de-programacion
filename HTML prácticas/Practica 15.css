@@ -1,0 +1,13 @@
+table, th, td {
+font-family: Arial;
+font-size: 15px;
+margin: 5px;
+border: 8px;
+border-collapse: Collapse;
+padding: 6px;
+text-align: right;
+font-style: bold;
+}
+table {
+border-spacing: 5px;
+}
